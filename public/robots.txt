@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /showroom/
+
+Sitemap: https://www.beyondskyblue.space/sitemap.xml
