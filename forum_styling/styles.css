@@ -234,3 +234,27 @@
   .bsb-title a, .bsb-title a span { color: LinkText; }
   .bsb-guide summary { border: 1px solid ButtonText; }
 }
+
+/* Guest actions in Flarum's navigation bar */
+#header .item-signUp .Button,
+#header .item-logIn .Button {
+  background: #0b2032;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 8px;
+}
+#header .item-signUp .Button {
+  background: #8fd6ff;
+  color: #0b2032;
+}
+#header .item-signUp .Button:hover,
+#header .item-logIn .Button:hover {
+  background: #fff;
+  color: #0b2032;
+}
+#header .item-signUp .Button:focus-visible,
+#header .item-logIn .Button:focus-visible {
+  outline: 3px solid #ffd27a;
+  outline-offset: 2px;
+}
