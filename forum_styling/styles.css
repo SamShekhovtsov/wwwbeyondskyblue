@@ -1,0 +1,227 @@
+/* BeyondSkyBlue | Flarum Custom Styles. Paste without style tags. */
+.bsb-sky, .bsb-base {
+  background: #0b1725;
+  color: #fff;
+  font: 15px "Segoe UI", system-ui, sans-serif;
+  line-height: 1.55;
+}
+.bsb-sky {
+  position: relative;
+  background: linear-gradient(90deg, #091422, #0e2033 30%);
+  border-bottom: 2px solid #8fd6ff;
+}
+.bsb-sky::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto auto;
+  width: 69%;
+  max-width: 1100px;
+  height: 100%;
+  max-height: 380px;
+  background:
+    linear-gradient(90deg, #0e2033, rgba(14,32,51,.8) 14%, transparent 51%),
+    linear-gradient(0deg, #0e2033, transparent 22%),
+    url("https://www.beyondskyblue.space/assets/progress/saab340b-round163-flying.png") center 31% no-repeat;
+  background-size: cover;
+}
+.bsb-wrap.container {
+  position: relative;
+  max-width: 1300px;
+  margin: auto;
+  box-sizing: border-box;
+}
+.bsb-sky .bsb-wrap { padding-top: 26px; padding-bottom: 32px; }
+.bsb-sky a, .bsb-base a { color: inherit; text-decoration: none; }
+.bsb-strip, .bsb-links, .bsb-end {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+.bsb-strip { gap: 18px; }
+.bsb-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  font: 800 18px Oxanium, "Segoe UI", sans-serif;
+}
+.bsb-brand span {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255,255,255,.24);
+  border-radius: 8px;
+  background: rgba(255,255,255,.1);
+  font-size: 13px;
+  color: #8fd6ff;
+}
+.bsb-sim, .bsb-base h2 {
+  color: #8fd6ff;
+  text-transform: uppercase;
+  font: 700 15px Rajdhani, "Segoe UI", sans-serif;
+  letter-spacing: .12em;
+}
+.bsb-sim { border-left: 1px solid #57738b; padding-left: 18px; color: #ffd27a; }
+.bsb-sky .bsb-title {
+  margin: 22px 0 6px;
+  color: white;
+  font: 800 clamp(34px, 4.6vw, 66px) Oxanium, "Segoe UI", sans-serif;
+  letter-spacing: -.045em;
+  line-height: 1.1;
+}
+.bsb-title span { color: #8fd6ff; }
+@supports (background-clip: text) {
+  .bsb-title a {
+    background: linear-gradient(102deg, #fff 4%, #8fd6ff 40%, #ffd27a 76%, #fff);
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 2px 12px rgba(143,214,255,.24));
+  }
+  .bsb-title span { color: inherit; }
+}
+.bsb-intro { max-width: 470px; margin: 0 0 20px; color: #deebf6; font-size: 17px; }
+.bsb-links { max-width: 550px; align-items: flex-start; font: 700 17px Rajdhani, "Segoe UI", sans-serif; }
+.bsb-links > a, .bsb-guide summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 42px;
+  cursor: pointer;
+}
+.bsb-guide summary {
+  padding: 0 16px;
+  background: #8fd6ff;
+  border-radius: 8px;
+  color: #091827;
+  list-style: none;
+}
+.bsb-guide summary::-webkit-details-marker { display: none; }
+.bsb-guide summary::after { content: "+"; font: 20px system-ui; }
+.bsb-guide[open] summary::after { content: "−"; }
+.bsb-guide summary:hover { background: #bce8ff; }
+.bsb-guide ol {
+  max-width: 470px;
+  margin: 14px 0 0;
+  padding: 14px 18px 14px 38px;
+  border-radius: 8px;
+  background: #0b1725;
+  color: #deebf6;
+  font: 15px "Segoe UI", system-ui, sans-serif;
+  line-height: 1.55;
+}
+.bsb-guide li + li { margin-top: 7px; }
+.bsb-guide li::marker, .bsb-links > a span { color: #ffd27a; }
+.bsb-links a:hover, .bsb-base a:hover, .bsb-strip a:hover { color: #ffd27a; }
+.bsb-sky a:focus-visible, .bsb-guide summary:focus-visible, .bsb-base a:focus-visible {
+  outline: 3px solid #ffd27a;
+  outline-offset: 4px;
+}
+
+/* Use the installed forum palette for light, dark and high contrast modes. */
+.bsb-sky ~ #app .WelcomeHero { display: none; }
+#app .Header-title #home-link, #app .DiscussionHero-title {
+  font-family: Oxanium, "Segoe UI", sans-serif;
+  font-weight: 700;
+}
+#app .IndexPage-newDiscussion, #app .DiscussionPage-nav .Button--primary {
+  border-radius: 8px;
+  background: #8fd6ff;
+  color: #0b2032;
+  border-color: #8fd6ff;
+  font-weight: 700;
+}
+#app .IndexPage-newDiscussion:hover, #app .DiscussionPage-nav .Button--primary:hover {
+  background: #bce8ff;
+  border-color: #277da8;
+}
+#app .IndexPage-nav .active > .LinkButton {
+  border-radius: 8px;
+  box-shadow: inset 3px 0 #32d2d9;
+  background: var(--control-bg);
+  color: var(--text-color);
+}
+#app .IndexPage .DiscussionList .Placeholder {
+  background: var(--control-bg);
+  border-radius: 12px;
+  padding: 34px 20px;
+  text-align: center;
+  color: var(--text-color);
+}
+#app .DiscussionListItem-title { font-weight: 600; }
+#app .DiscussionListItem--unread .DiscussionListItem-title { font-weight: 800; }
+#app .Post-body { line-height: 1.65; }
+#app .Post-body blockquote { border-left: 3px solid #277da8; }
+@media (min-width: 768px) {
+  #app .IndexPage .Page-container { padding-top: 32px; }
+  #app .IndexPage .DiscussionListItem {
+    margin-bottom: 8px;
+    border: 1px solid var(--control-bg);
+    border-radius: 10px;
+  }
+  #app .IndexPage .DiscussionListItem:hover { border-color: #277da8; }
+}
+
+/* Footer */
+.bsb-base { margin-top: 48px; }
+.bsb-route { display: flex; align-items: center; gap: 14px; color: #8fd6ff; }
+.bsb-route::before, .bsb-route::after {
+  content: "";
+  flex: 4;
+  border-top: 1px dashed #45617a;
+}
+.bsb-route::after { flex: 1; border-top-style: solid; }
+.bsb-route svg { transform: rotate(-9deg); }
+.bsb-base .bsb-wrap { padding-top: 14px; }
+.bsb-columns {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr auto;
+  gap: 6%;
+  padding: 18px 0 30px;
+}
+.bsb-base h2 { margin: 8px 0 12px; }
+.bsb-base p { margin: 12px 0 0; color: #c1d1df; max-width: 420px; }
+.bsb-base nav a { display: block; padding: 4px 0; }
+.bsb-end {
+  justify-content: space-between;
+  border-top: 1px solid #294057;
+  padding: 18px 0 24px;
+  color: #b4c9dc;
+  font-size: 14px;
+}
+
+@media (max-width: 991px) {
+  .bsb-links, .bsb-guide ol { max-width: 390px; box-sizing: border-box; }
+  .bsb-intro { max-width: 390px; font-size: 16px; }
+  .bsb-columns { gap: 24px; grid-template-columns: 1fr 1fr; }
+  .bsb-sky::before { width: 60%; background-position: center, center, 62% 31%; }
+}
+@media (max-width: 767px) {
+  .bsb-wrap.container { width: 100%; padding-left: 20px; padding-right: 20px; }
+  .bsb-sky { background: #0b1725; }
+  .bsb-sky::before {
+    width: 100%;
+    height: 178px;
+    background:
+      linear-gradient(0deg, #0b1725, transparent 48%),
+      linear-gradient(105deg, rgba(7,17,28,.94), transparent 65%),
+      url("https://www.beyondskyblue.space/assets/progress/saab340b-round163-flying.png") center 24% no-repeat;
+    background-size: cover;
+  }
+  .bsb-sky .bsb-wrap { padding-top: 16px; padding-bottom: 20px; }
+  .bsb-strip { display: block; }
+  .bsb-guide { max-width: 100%; }
+  .bsb-brand { font-size: 16px; gap: 8px; }
+  .bsb-brand span { width: 34px; height: 34px; font-size: 12px; }
+  .bsb-sim { display: block; padding: 0; border: 0; margin-top: 54px; font-size: 13px; }
+  .bsb-sky .bsb-title { margin: 6px 0; font-size: clamp(28px, 8vw, 40px); }
+  .bsb-intro { max-width: 490px; margin-bottom: 14px; font-size: 15px; }
+  .bsb-links { gap: 4px 16px; font-size: 15px; }
+  .bsb-guide summary { padding: 0 10px; gap: 6px; }
+  .bsb-columns { grid-template-columns: 1fr; gap: 16px; }
+  .bsb-base { margin-top: 28px; }
+}
+@media (forced-colors: active) {
+  .bsb-title a, .bsb-title a span { color: LinkText; }
+  .bsb-guide summary { border: 1px solid ButtonText; }
+}
