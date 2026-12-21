@@ -17,7 +17,7 @@
   width: 69%;
   max-width: 1100px;
   height: 100%;
-  max-height: 380px;
+  max-height: 460px;
   background:
     linear-gradient(90deg, #0e2033, rgba(14,32,51,.8) 14%, transparent 51%),
     linear-gradient(0deg, #0e2033, transparent 22%),
@@ -64,23 +64,30 @@
 }
 .bsb-sim { border-left: 1px solid #57738b; padding-left: 18px; color: #ffd27a; }
 .bsb-sky .bsb-title {
-  margin: 22px 0 6px;
+  margin: 20px 0 10px;
   color: white;
-  font: 800 clamp(34px, 4.6vw, 66px) Oxanium, "Segoe UI", sans-serif;
+  font: 800 clamp(32px, 4.35vw, 58px) Oxanium, "Segoe UI", sans-serif;
   letter-spacing: -.045em;
   line-height: 1.1;
 }
+.bsb-title small {
+  display: block;
+  color: #fff;
+  font: 700 22px Rajdhani, "Segoe UI", sans-serif;
+  letter-spacing: .02em;
+}
 .bsb-title span { color: #8fd6ff; }
 @supports (background-clip: text) {
-  .bsb-title a {
+  .bsb-title a span {
     background: linear-gradient(102deg, #fff 4%, #8fd6ff 40%, #ffd27a 76%, #fff);
     background-clip: text;
     color: transparent;
     filter: drop-shadow(0 2px 12px rgba(143,214,255,.24));
   }
-  .bsb-title span { color: inherit; }
+
 }
-.bsb-intro { max-width: 470px; margin: 0 0 20px; color: #deebf6; font-size: 17px; }
+.bsb-intro { max-width: 510px; margin: 0 0 7px; color: #deebf6; font-size: 16px; }
+.bsb-promise { margin: 12px 0 16px; color: #ffd27a; font-weight: 650; }
 .bsb-links { max-width: 550px; align-items: flex-start; font: 700 17px Rajdhani, "Segoe UI", sans-serif; }
 .bsb-links > a, .bsb-guide summary {
   display: inline-flex;
@@ -192,7 +199,7 @@
 
 @media (max-width: 991px) {
   .bsb-links, .bsb-guide ol { max-width: 390px; box-sizing: border-box; }
-  .bsb-intro { max-width: 390px; font-size: 16px; }
+  .bsb-intro { max-width: 390px; font-size: 15px; }
   .bsb-columns { gap: 24px; grid-template-columns: 1fr 1fr; }
   .bsb-sky::before { width: 60%; background-position: center, center, 62% 31%; }
 }
@@ -214,9 +221,11 @@
   .bsb-brand { font-size: 16px; gap: 8px; }
   .bsb-brand span { width: 34px; height: 34px; font-size: 12px; }
   .bsb-sim { display: block; padding: 0; border: 0; margin-top: 54px; font-size: 13px; }
-  .bsb-sky .bsb-title { margin: 6px 0; font-size: clamp(28px, 8vw, 40px); }
-  .bsb-intro { max-width: 490px; margin-bottom: 14px; font-size: 15px; }
-  .bsb-links { gap: 4px 16px; font-size: 15px; }
+  .bsb-sky .bsb-title { margin: 6px 0; font-size: clamp(25px, 8vw, 40px); }
+  .bsb-intro { max-width: 490px; margin-bottom: 7px; font-size: 14px; }
+  .bsb-title small { font-size: 18px; }
+  .bsb-promise { font-size: 14px; }
+  .bsb-links { gap: 4px 12px; font-size: 15px; }
   .bsb-guide summary { padding: 0 10px; gap: 6px; }
   .bsb-columns { grid-template-columns: 1fr; gap: 16px; }
   .bsb-base { margin-top: 28px; }
