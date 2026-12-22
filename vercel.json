@@ -3,5 +3,11 @@
     "api/discord/reverse-proxy.js": {
       "memory": 128
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/api/discord/:path*",
+      "destination": "/api/discord/reverse-proxy"
+    }
+  ]
 }
