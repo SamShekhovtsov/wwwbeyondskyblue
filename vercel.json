@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/discord/reverse-proxy.js": {
+      "runtime": "@vercel/node@3"
+    }
+  }
+}
