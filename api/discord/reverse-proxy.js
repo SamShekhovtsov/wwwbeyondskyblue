@@ -1,12 +1,11 @@
 export default async function handler(req, res) {
-  // Extract the path after /api/discord (e.g., /oauth2/token or /users/@me)
   const url = new URL(req.url, `https://${req.headers.host}`);
-  const subPath = url.pathname.replace(/^\/api\/discord/, '');
-  const targetPath = '/api/v9' + subPath;
+  const endpoint = url.searchParams.get('endpoint') || '';
+  const targetPath = '/api/v9/' + endpoint.replace(/^\/+/, '');
 
   const allowedPaths = ['/api/v9/oauth2/token', '/api/v9/users/@me'];
   if (!allowedPaths.includes(targetPath)) {
-    return res.status(404).json({ error: 'Not Found', path: targetPath });
+    return res.status(404).json({ error: 'Not Found', targetPath });
   }
 
   const targetUrl = 'https://discord.com' + targetPath;
