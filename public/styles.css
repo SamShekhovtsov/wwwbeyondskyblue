@@ -385,6 +385,49 @@ h3,
   text-decoration: underline;
 }
 
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.25rem;
+}
+
+.social-links a {
+  display: inline-flex;
+  min-height: 2.5rem;
+  align-items: center;
+  border: 1px solid rgba(142, 211, 255, 0.26);
+  border-radius: 0.45rem;
+  padding: 0.45rem 0.8rem;
+  background: rgba(142, 211, 255, 0.06);
+  color: #bfe8ff;
+  font-family: Oxanium, Rajdhani, "Segoe UI", system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  border-color: #8ed3ff;
+  background: rgba(142, 211, 255, 0.16);
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-footer .social-links {
+  margin-top: 0;
+}
+
+.site-footer .social-links a {
+  min-height: auto;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #9bdcff;
+}
+
 .legal-page {
   min-height: 100vh;
   background: radial-gradient(circle at 75% 0%, rgba(30, 121, 169, 0.2), transparent 32rem), #07111c;
