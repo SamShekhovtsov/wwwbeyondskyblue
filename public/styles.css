@@ -451,6 +451,52 @@ h3,
   color: #fff;
 }
 
+/* Official-channel buttons follow the reference site's platform-specific treatment. */
+.social-links a[href*="x.com"] {
+  border-color: #111827 !important;
+  background: #111827 !important;
+  color: #fff !important;
+}
+
+.social-links a[href*="instagram.com"] {
+  border-color: #d62976 !important;
+  background: linear-gradient(135deg, #feda75 0%, #fa7e1e 28%, #d62976 62%, #4f5bd5 100%) !important;
+  color: #fff !important;
+}
+
+.social-links a[href*="facebook.com"] {
+  border-color: #1877f2 !important;
+  background: #1877f2 !important;
+  color: #fff !important;
+}
+
+.social-links a[href*="linkedin.com"] {
+  border-color: #0a66c2 !important;
+  background: #0a66c2 !important;
+  color: #fff !important;
+}
+
+.social-links a[href*="discord.gg"] {
+  border-color: #5865f2 !important;
+  background: #5865f2 !important;
+  color: #fff !important;
+}
+
+.social-links a[href*="x.com"]:hover,
+.social-links a[href*="x.com"]:focus-visible,
+.social-links a[href*="instagram.com"]:hover,
+.social-links a[href*="instagram.com"]:focus-visible,
+.social-links a[href*="facebook.com"]:hover,
+.social-links a[href*="facebook.com"]:focus-visible,
+.social-links a[href*="linkedin.com"]:hover,
+.social-links a[href*="linkedin.com"]:focus-visible,
+.social-links a[href*="discord.gg"]:hover,
+.social-links a[href*="discord.gg"]:focus-visible {
+  filter: brightness(1.12);
+  color: #fff !important;
+  transform: translateY(-1px);
+}
+
 .legal-page {
   min-height: 100vh;
   background: radial-gradient(circle at 75% 0%, rgba(30, 121, 169, 0.2), transparent 32rem), #07111c;
