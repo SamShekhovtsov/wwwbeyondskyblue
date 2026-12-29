@@ -1437,7 +1437,49 @@ h3,
 .purchase-panel p:not(.section-kicker),
 .beta-panel p:not(.section-kicker) { margin: 6px 0 0; color: #53616e; line-height: 1.6; }
 
-.purchase-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+.purchase-actions { display: flex; flex-wrap: wrap; gap: 16px; justify-content: flex-end; }
+
+.purchase-actions .button {
+  min-height: 56px;
+  padding: 12px 22px;
+  text-align: center;
+  font-size: 1.05rem;
+  font-weight: 800;
+  box-shadow: 0 3px 0 var(--button-edge), 0 7px 14px rgba(13, 37, 69, 0.16);
+}
+
+.buy-simmarket {
+  --button-edge: #00388e;
+  background: #065edb;
+  color: #fff;
+}
+
+.buy-gumroad {
+  --button-edge: #ab286d;
+  background: #ff90e8;
+  color: #210d24;
+}
+
+.purchase-actions svg {
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.buy-simmarket:hover { background: #004bbd; }
+.buy-gumroad:hover { background: #ff70d9; }
+.purchase-actions .button:focus-visible {
+  outline: 3px solid #09243e;
+  outline-offset: 5px;
+}
+
+.purchase-actions .button:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--button-edge);
+}
 
 .beta-panel {
   border-color: rgba(242, 169, 31, 0.55);
@@ -1896,13 +1938,25 @@ body.viewer-open {
     width: fit-content;
   }
 
+  .purchase-panel {
+    padding: 16px 10px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .purchase-actions,
   .feedback-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .purchase-actions {
     display: grid;
+  }
+
+  .purchase-actions .button {
+    min-width: 0;
+    gap: 6px;
+    padding-inline: 10px;
+    font-size: 1rem;
   }
 
   .image-viewer {
