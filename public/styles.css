@@ -1413,6 +1413,37 @@ h3,
   font-weight: 700;
 }
 
+.edition-release {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: clamp(24px, 4vw, 64px);
+  align-items: center;
+}
+
+.edition-release img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.edition-release .section-title span { color: #ffcf33; }
+.edition-release .section-copy { margin: 18px 0; }
+.edition-release .purchase-actions { justify-content: flex-start; margin: 24px 0; }
+.edition-release .button:focus-visible { outline-color: #fff; }
+.edition-release .release-support { line-height: 1.6; }
+.edition-release a:not(.button) {
+  color: var(--sky);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+#msfs2024, #msfs2020 { scroll-margin-top: 88px; }
+
+@media (max-width: 1100px) {
+  .edition-release { grid-template-columns: minmax(0, 1fr); }
+}
+
 .release-post .chronology-content {
   border-color: rgba(39, 125, 168, 0.58);
   background:
