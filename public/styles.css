@@ -1429,7 +1429,8 @@ h3,
 .edition-release .section-title span { color: #ffcf33; }
 .edition-release .section-copy { margin: 18px 0; }
 .edition-release .purchase-actions { justify-content: flex-start; margin: 24px 0; }
-.edition-release .button:focus-visible { outline-color: #fff; }
+.edition-release .button:focus-visible,
+.release-artwork .button:focus-visible { outline-color: #fff; }
 .edition-release .release-support { line-height: 1.6; }
 .edition-release a:not(.button) {
   color: var(--sky);
@@ -1469,6 +1470,16 @@ h3,
 .beta-panel p:not(.section-kicker) { margin: 6px 0 0; color: #53616e; line-height: 1.6; }
 
 .purchase-actions { display: flex; flex-wrap: wrap; gap: 16px; justify-content: flex-end; }
+
+.release-artwork {
+  margin: 24px 0 16px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #06152c;
+}
+
+.release-artwork img { display: block; width: 100%; height: auto; }
+.release-artwork .purchase-actions { justify-content: center; padding: 16px 12px 24px; }
 
 .purchase-actions .button {
   min-height: 56px;
